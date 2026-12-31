@@ -4,3 +4,8 @@ The Object Detection System is a python-based application that detects and ident
 <br>
 # Technologies used-: <br>
 Python <br> OpenCV <br> SSD MobileNet V3 <br> COCO Dataset 
+<br>
+# Important note 
+<br>
+main.py: live webcam detection(run locally) <br>
+app.py: web version (deployed)
